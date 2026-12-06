@@ -22,7 +22,7 @@
             <input type="date" id="data-nascimento" name="data-nascimento" required>
 
             <label for="cpf">CPF:</label>
-            <input type="text" id="cpf" name="cpf" placeholder="Digite seu CPF" required>
+            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" maxlength="14" pattern="^\d{3}\.\d{3}\.\d{3}-\d{2}$" inputmode="numeric" required>
 
             <label for="sexo">Sexo:</label>
                 <select id="sexo" name="sexo" required>
@@ -36,13 +36,18 @@
             <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
 
             <label for="telefone">Telefone:</label>
-            <input type="text" id="telefone" name="telefone" placeholder="Digite seu telefone" required>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" maxlength="15" required>
 
         </div>
         
         <div class="termos">
             <input type="checkbox" id="termos" name="termos" required>
-            <label for="termos">Declaro que li e concordo com os Termos e Condições e com a Política de Privacidade. </label>
+            <label for="termos">Declaro que li e concordo com os <a href="">Termos e Condições</a> e com a <a href="">Política de Privacidade</a>. </label>
+        </div>
+
+        <div class="botoes">
+            <button class="b1" type="button" id="cancel-button">cancelar</button>
+            <button class="b2" type="submit" id="submit-button">Fazer inscrição</button>
         </div>
         
     </div>
